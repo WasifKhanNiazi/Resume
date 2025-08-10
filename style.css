@@ -1,0 +1,387 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  justify-content: center;
+  background-color: rgb(240, 242, 243);
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 90%;
+  max-width: 1100px;
+  height: 100%;
+  margin: 10px auto;
+  padding: 0;
+  gap: 2%;
+  background-color: rgb(240, 242, 243);
+  overflow-y: auto;
+}
+
+.left-column {
+  width: 35%;
+  height: auto;
+  overflow: hidden;
+  background-color: #EAECEE;
+  border-radius: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.About {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #0084c8;
+  margin-top: 20px;
+  background-color: #EAECEE;
+}
+
+.right-column {
+  width: 63%;
+  height: auto;
+  padding: 0 20px 20px 50px;
+  overflow: hidden;
+  background-color: #EAECEE;
+  border-radius: 20px;
+  text-align: left;
+}
+
+.right-column *:not(.progress-bar):not(.double-hr):not(.hr-back):not(.hr-front) {
+  background-color: inherit !important;
+}
+
+.triangle {
+  width: 250px;
+  height: 700px;
+  background-color: #0084c8;
+  transform: rotate(55deg);
+  position: absolute;
+  top: -295px;
+  right: 40%;
+  z-index: 1;
+}
+
+.image-placeholder {
+  width: 200px;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 50%;
+  margin: 20px auto;
+  position: relative;
+  z-index: 2;
+  top: 18px;
+}
+
+.image-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%);
+  object-position: center 10%;
+  position: relative;
+}
+
+.header {
+  margin-top: 20px;
+  background-color: #EAECEE;
+}
+
+.header h1 {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #0084c8;
+  background-color: #EAECEE;
+}
+
+.header h2 {
+  margin-top: 5px;
+  color: #797979;
+  font-size: 16px;
+  font-weight: normal;
+  background-color: #EAECEE;
+}
+
+.section {
+  margin: 20px 0;
+  background-color: #EAECEE;
+}
+
+.section h3 {
+  text-align: center;
+  font-size: 16px;
+  color: #4a4a4b;
+  margin-top:50px;
+  background-color: #EAECEE;
+}
+
+.section p {
+  text-align: left;
+  margin: 20px;
+  color: #444444;
+  font-size: 16px;
+  font-family: caption;
+  background-color: #EAECEE;
+}
+
+.Skills-Table {
+  margin: 20px;
+  font-size: 14px;
+  background-color: #EAECEE;
+}
+
+.skill-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2px;
+  gap: 10px;
+  background-color: #EAECEE;
+}
+
+.skill-name {
+  width: 50%;
+  text-align: left;
+  font-size: 12px;
+  margin-bottom: 10px;
+  color: #929292;
+  font-family: caption;
+  background-color: #EAECEE;
+}
+
+.skills-bar {
+  width: 50%;
+  height: 10px;
+  background-color: #b8babc;
+  overflow: hidden;
+  border: 1px solid #ccc;
+  position: relative;
+}
+
+.skills-bar::before {
+  content: '';
+  display: block;
+  height: 100%;
+  background-color: #444444; /* Dark filler color */
+  width: 0; /* Default width, overridden by specific rules */
+}
+
+.skill-row:nth-child(1) .skills-bar::before { width: 85%; } /* COMMUNICATION */
+.skill-row:nth-child(2) .skills-bar::before { width: 50%; } /* PROGRAMMING */
+.skill-row:nth-child(3) .skills-bar::before { width: 60%; } /* ORGANIZATION */
+.skill-row:nth-child(4) .skills-bar::before { width: 65%; } /* LEADERSHIP */
+.skill-row:nth-child(5) .skills-bar::before { width: 80%; } /* TEAM PLAYER */
+
+.skills-container table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  font-size: 16px;
+  text-align: left;
+  color: #929292;
+  font-family: caption;
+  background-color: #EAECEE;
+}
+
+.skills-container th,
+.skills-container td {
+  padding: 5px;
+  background-color: #EAECEE;
+}
+
+.skills-container th {
+  background-color: #EAECEE;
+  color: #0084C8;
+  font-weight: bold;
+}
+
+.section h3.Sh {
+  text-align: left;
+  color: #0084C8;
+  margin-top:50px;
+  margin-left: 25px;
+  background-color: #EAECEE;
+}
+
+.double-hr2 {
+  position: relative;
+  height: 2px;
+  margin: 20px 0;
+  background-color: #EAECEE;
+}
+
+.hr-back2 {
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: #444444;
+  border: none;
+  top: 0;
+  left: 0;
+}
+
+.hr-front2 {
+  position: absolute;
+  width: 9%;
+  height: 5px;
+  background-color: #00adef;
+  border: none;
+  top: -1.5px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 2px #00adef;
+}
+
+.right-column .section {
+  margin: 30px 0;
+}
+
+.work-entry-columns,
+.edu-entry-columns {
+  display: flex;
+  gap: 20px;
+}
+
+.work-title,
+.edu-title {
+  width: 180px;
+  color: #444444;
+}
+
+.work-description,
+.edu-description {
+  width: 300px;
+  color: #444444;
+}
+
+.work-title p,
+.edu-title p,
+.work-description p,
+.edu-description p {
+  margin: 0;
+  padding-bottom: 10px;
+  font-family: caption;
+}
+
+.hobbies-list {
+  display: flex;
+  gap: 30px;
+  justify-content: left;
+  padding: 0;
+}
+
+.hobbies {
+  text-align: left;
+  margin-top: 25px;
+  color: #444444;
+}
+
+.Work-Experience {
+  text-align: left;
+  margin-top: 25px;
+  color: #444444;
+}
+
+.Education {
+  text-align: left;
+  margin-top: 25px;
+  color: #444444;
+}
+
+.hobbies-list {
+  display: flex;
+  gap: 30px;
+  justify-content: left;
+  padding: 0;
+  margin: 20px 0;
+  background-color: #EAECEE;
+}
+
+.hobby {
+  font-size: 16px;
+  color: #444444;
+  font-family: caption;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background-color: #EAECEE;
+}
+
+.hobby i {
+  font-size: 24px;
+  color: #444444;
+  background-color: #EAECEE;
+  font-size: 28px;
+}
+
+.double-hr {
+  position: relative;
+  height: 2px;
+  margin: 20px 0;
+}
+
+.hr-back {
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: #444444;
+  border: none;
+  top: 0;
+  left: 0;
+}
+
+.hr-front {
+  position: absolute;
+  width: 5%;
+  height: 5px;
+  background-color: #00adef;
+  border: none;
+  top: -1.5px;
+  left: 0;
+  box-shadow: 0 0 2px #00adef;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+  }
+
+  .left-column,
+  .right-column {
+    width: 90%;
+    height: auto;
+  }
+
+  .image-placeholder {
+    width: 40%;
+    height: auto;
+    top: 2%;
+    margin: 20px auto;
+  }
+
+  .triangle {
+    width: 60%;
+    height: 60%;
+    transform: rotate(45deg);
+    transform-origin: 120% 15%;
+  }
+}
+
+@media (max-width: 480px) {
+  .image-placeholder {
+    width: 60%;
+    height: auto;
+  }
+
+  .right-column {
+    padding: 0 10px;
+  }
+
+  .hobbies-list {
+    gap: 10px;
+    font-size: 14px;
+  }
+}
